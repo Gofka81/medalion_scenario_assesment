@@ -1,0 +1,84 @@
+{"contact_date": "2026-10-02", "queue": "Bookings", "inbound": 1, "answered": 0, "answered_within_sl": 0, "abandoned_short": 1, "service_level": null, "avg_handle_time_s": null}
+{"contact_date": "2026-10-02", "queue": "Parent Support", "inbound": 1, "answered": 0, "answered_within_sl": 0, "abandoned_short": 1, "service_level": null, "avg_handle_time_s": 831.0}
+{"contact_date": "2026-10-02", "queue": "Tutor Support", "inbound": 0, "answered": 0, "answered_within_sl": 0, "abandoned_short": 0, "service_level": null, "avg_handle_time_s": null}
+{"contact_date": "2026-10-03", "queue": "Bookings", "inbound": 1, "answered": 0, "answered_within_sl": 0, "abandoned_short": 1, "service_level": null, "avg_handle_time_s": null}
+{"contact_date": "2026-10-03", "queue": "Parent Support", "inbound": 2, "answered": 2, "answered_within_sl": 0, "abandoned_short": 0, "service_level": 0.0, "avg_handle_time_s": 614.5}
+{"contact_date": "2026-10-04", "queue": "Parent Support", "inbound": 1, "answered": 1, "answered_within_sl": 1, "abandoned_short": 0, "service_level": 1.0, "avg_handle_time_s": 549.0}
+{"contact_date": "2026-10-04", "queue": "Tutor Support", "inbound": 0, "answered": 0, "answered_within_sl": 0, "abandoned_short": 0, "service_level": null, "avg_handle_time_s": 645.0}
+{"contact_date": "2026-10-05", "queue": "Parent Support", "inbound": 1, "answered": 0, "answered_within_sl": 0, "abandoned_short": 1, "service_level": null, "avg_handle_time_s": null}
+{"contact_date": "2026-10-05", "queue": "Tutor Support", "inbound": 1, "answered": 1, "answered_within_sl": 1, "abandoned_short": 0, "service_level": 1.0, "avg_handle_time_s": 729.0}
+{"contact_date": "2026-10-06", "queue": "Bookings", "inbound": 2, "answered": 2, "answered_within_sl": 1, "abandoned_short": 0, "service_level": 0.5, "avg_handle_time_s": 777.5}
+{"contact_date": "2026-10-06", "queue": "Parent Support", "inbound": 0, "answered": 0, "answered_within_sl": 0, "abandoned_short": 0, "service_level": null, "avg_handle_time_s": null}
+{"contact_date": "2026-10-07", "queue": "Bookings", "inbound": 1, "answered": 1, "answered_within_sl": 1, "abandoned_short": 0, "service_level": 1.0, "avg_handle_time_s": 268.0}
+{"contact_date": "2026-10-07", "queue": "Tutor Support", "inbound": 2, "answered": 0, "answered_within_sl": 0, "abandoned_short": 1, "service_level": 1.0, "avg_handle_time_s": null}
+{"contact_date": "2026-10-08", "queue": "Parent Support", "inbound": 1, "answered": 1, "answered_within_sl": 0, "abandoned_short": 0, "service_level": 0.0, "avg_handle_time_s": 227.0}
+{"contact_date": "2026-10-08", "queue": "Tutor Support", "inbound": 2, "answered": 2, "answered_within_sl": 2, "abandoned_short": 0, "service_level": 1.0, "avg_handle_time_s": 625.5}
+{"contact_date": "2026-10-09", "queue": "Tutor Support", "inbound": 1, "answered": 1, "answered_within_sl": 0, "abandoned_short": 0, "service_level": 0.0, "avg_handle_time_s": 848.0}
+{"contact_date": "2026-10-10", "queue": "Parent Support", "inbound": 1, "answered": 0, "answered_within_sl": 0, "abandoned_short": 0, "service_level": 0.0, "avg_handle_time_s": 533.0}
+{"contact_date": "2026-10-11", "queue": "Escalations", "inbound": 1, "answered": 1, "answered_within_sl": 0, "abandoned_short": 0, "service_level": 0.0, "avg_handle_time_s": 733.0}
+{"contact_date": "2026-10-11", "queue": "Parent Support", "inbound": 1, "answered": 0, "answered_within_sl": 0, "abandoned_short": 1, "service_level": null, "avg_handle_time_s": 372.0}
+{"contact_date": "2026-10-11", "queue": "Tutor Support", "inbound": 1, "answered": 1, "answered_within_sl": 0, "abandoned_short": 0, "service_level": 0.0, "avg_handle_time_s": 911.0}
+{"contact_date": "2026-10-12", "queue": "Bookings", "inbound": 0, "answered": 0, "answered_within_sl": 0, "abandoned_short": 0, "service_level": null, "avg_handle_time_s": null}
+{"contact_date": "2026-10-12", "queue": "Parent Support", "inbound": 1, "answered": 1, "answered_within_sl": 1, "abandoned_short": 0, "service_level": 1.0, "avg_handle_time_s": 417.0}
+{"contact_date": "2026-10-13", "queue": "Bookings", "inbound": 1, "answered": 0, "answered_within_sl": 0, "abandoned_short": 0, "service_level": 0.0, "avg_handle_time_s": null}
+{"contact_date": "2026-10-13", "queue": "Tutor Support", "inbound": 1, "answered": 0, "answered_within_sl": 0, "abandoned_short": 1, "service_level": null, "avg_handle_time_s": 621.0}
+{"contact_date": "2026-10-14", "queue": "Parent Support", "inbound": 1, "answered": 1, "answered_within_sl": 0, "abandoned_short": 0, "service_level": 0.0, "avg_handle_time_s": 1078.0}
+{"contact_date": "2026-10-14", "queue": "Tutor Support", "inbound": 1, "answered": 0, "answered_within_sl": 0, "abandoned_short": 0, "service_level": 0.0, "avg_handle_time_s": null}
+{"contact_date": "2026-10-15", "queue": "Parent Support", "inbound": 2, "answered": 2, "answered_within_sl": 0, "abandoned_short": 0, "service_level": 0.0, "avg_handle_time_s": 689.0}
+{"contact_date": "2026-10-16", "queue": "Escalations", "inbound": 1, "answered": 1, "answered_within_sl": 1, "abandoned_short": 0, "service_level": 1.0, "avg_handle_time_s": 583.0}
+{"contact_date": "2026-10-16", "queue": "Parent Support", "inbound": 3, "answered": 1, "answered_within_sl": 1, "abandoned_short": 1, "service_level": 1.0, "avg_handle_time_s": 348.0}
+{"contact_date": "2026-10-17", "queue": "Bookings", "inbound": 0, "answered": 0, "answered_within_sl": 0, "abandoned_short": 0, "service_level": null, "avg_handle_time_s": null}
+{"contact_date": "2026-10-17", "queue": "Escalations", "inbound": 1, "answered": 0, "answered_within_sl": 0, "abandoned_short": 0, "service_level": 0.0, "avg_handle_time_s": null}
+{"contact_date": "2026-10-17", "queue": "Parent Support", "inbound": 3, "answered": 3, "answered_within_sl": 3, "abandoned_short": 0, "service_level": 1.0, "avg_handle_time_s": 530.3333333333334}
+{"contact_date": "2026-10-17", "queue": "Tutor Support", "inbound": 1, "answered": 1, "answered_within_sl": 1, "abandoned_short": 0, "service_level": 1.0, "avg_handle_time_s": 232.0}
+{"contact_date": "2026-10-18", "queue": "Tutor Support", "inbound": 0, "answered": 0, "answered_within_sl": 0, "abandoned_short": 0, "service_level": null, "avg_handle_time_s": 814.0}
+{"contact_date": "2026-10-19", "queue": "Bookings", "inbound": 2, "answered": 2, "answered_within_sl": 2, "abandoned_short": 0, "service_level": 1.0, "avg_handle_time_s": 353.0}
+{"contact_date": "2026-10-19", "queue": "Parent Support", "inbound": 1, "answered": 1, "answered_within_sl": 1, "abandoned_short": 0, "service_level": 1.0, "avg_handle_time_s": 438.0}
+{"contact_date": "2026-10-20", "queue": "Tutor Support", "inbound": 1, "answered": 1, "answered_within_sl": 1, "abandoned_short": 0, "service_level": 1.0, "avg_handle_time_s": 654.0}
+{"contact_date": "2026-10-21", "queue": "Bookings", "inbound": 1, "answered": 1, "answered_within_sl": 1, "abandoned_short": 0, "service_level": 1.0, "avg_handle_time_s": 714.0}
+{"contact_date": "2026-10-22", "queue": "Bookings", "inbound": 2, "answered": 2, "answered_within_sl": 1, "abandoned_short": 0, "service_level": 0.5, "avg_handle_time_s": 415.5}
+{"contact_date": "2026-10-22", "queue": "Escalations", "inbound": 1, "answered": 1, "answered_within_sl": 1, "abandoned_short": 0, "service_level": 1.0, "avg_handle_time_s": 689.0}
+{"contact_date": "2026-10-23", "queue": "Bookings", "inbound": 1, "answered": 1, "answered_within_sl": 0, "abandoned_short": 0, "service_level": 0.0, "avg_handle_time_s": 794.0}
+{"contact_date": "2026-10-23", "queue": "Parent Support", "inbound": 0, "answered": 0, "answered_within_sl": 0, "abandoned_short": 0, "service_level": null, "avg_handle_time_s": 709.0}
+{"contact_date": "2026-10-24", "queue": "Bookings", "inbound": 2, "answered": 2, "answered_within_sl": 1, "abandoned_short": 0, "service_level": 0.5, "avg_handle_time_s": 560.5}
+{"contact_date": "2026-10-24", "queue": "Escalations", "inbound": 1, "answered": 1, "answered_within_sl": 1, "abandoned_short": 0, "service_level": 1.0, "avg_handle_time_s": 546.0}
+{"contact_date": "2026-10-24", "queue": "Tutor Support", "inbound": 1, "answered": 1, "answered_within_sl": 1, "abandoned_short": 0, "service_level": 1.0, "avg_handle_time_s": 216.0}
+{"contact_date": "2026-10-25", "queue": "Bookings", "inbound": 1, "answered": 1, "answered_within_sl": 0, "abandoned_short": 0, "service_level": 0.0, "avg_handle_time_s": 858.0}
+{"contact_date": "2026-10-26", "queue": "Parent Support", "inbound": 1, "answered": 1, "answered_within_sl": 1, "abandoned_short": 0, "service_level": 1.0, "avg_handle_time_s": 249.0}
+{"contact_date": "2026-10-27", "queue": "Parent Support", "inbound": 2, "answered": 1, "answered_within_sl": 1, "abandoned_short": 0, "service_level": 0.5, "avg_handle_time_s": 450.0}
+{"contact_date": "2026-10-29", "queue": "Escalations", "inbound": 1, "answered": 1, "answered_within_sl": 1, "abandoned_short": 0, "service_level": 1.0, "avg_handle_time_s": 758.0}
+{"contact_date": "2026-10-29", "queue": "Parent Support", "inbound": 1, "answered": 1, "answered_within_sl": 1, "abandoned_short": 0, "service_level": 1.0, "avg_handle_time_s": 1069.0}
+{"contact_date": "2026-10-30", "queue": "Escalations", "inbound": 1, "answered": 0, "answered_within_sl": 0, "abandoned_short": 1, "service_level": null, "avg_handle_time_s": null}
+{"contact_date": "2026-10-30", "queue": "Tutor Support", "inbound": 1, "answered": 1, "answered_within_sl": 1, "abandoned_short": 0, "service_level": 1.0, "avg_handle_time_s": 856.0}
+{"contact_date": "2026-10-31", "queue": "Bookings", "inbound": 1, "answered": 0, "answered_within_sl": 0, "abandoned_short": 0, "service_level": 0.0, "avg_handle_time_s": null}
+{"contact_date": "2026-10-31", "queue": "Escalations", "inbound": 1, "answered": 1, "answered_within_sl": 1, "abandoned_short": 0, "service_level": 1.0, "avg_handle_time_s": 800.0}
+{"contact_date": "2026-10-31", "queue": "Parent Support", "inbound": 1, "answered": 1, "answered_within_sl": 0, "abandoned_short": 0, "service_level": 0.0, "avg_handle_time_s": 140.0}
+{"contact_date": "2026-10-31", "queue": "Tutor Support", "inbound": 1, "answered": 1, "answered_within_sl": 1, "abandoned_short": 0, "service_level": 1.0, "avg_handle_time_s": 161.0}
+{"contact_date": "2026-11-02", "queue": "Escalations", "inbound": 1, "answered": 1, "answered_within_sl": 1, "abandoned_short": 0, "service_level": 1.0, "avg_handle_time_s": 359.0}
+{"contact_date": "2026-11-02", "queue": "Parent Support", "inbound": 1, "answered": 1, "answered_within_sl": 1, "abandoned_short": 0, "service_level": 1.0, "avg_handle_time_s": 430.0}
+{"contact_date": "2026-11-02", "queue": "Tutor Support", "inbound": 0, "answered": 0, "answered_within_sl": 0, "abandoned_short": 0, "service_level": null, "avg_handle_time_s": 364.0}
+{"contact_date": "2026-11-03", "queue": "Parent Support", "inbound": 2, "answered": 1, "answered_within_sl": 1, "abandoned_short": 1, "service_level": 2.0, "avg_handle_time_s": 847.0}
+{"contact_date": "2026-11-04", "queue": "Bookings", "inbound": 1, "answered": 1, "answered_within_sl": 1, "abandoned_short": 0, "service_level": 1.0, "avg_handle_time_s": 436.0}
+{"contact_date": "2026-11-04", "queue": "Escalations", "inbound": 1, "answered": 1, "answered_within_sl": 1, "abandoned_short": 0, "service_level": 1.0, "avg_handle_time_s": 173.0}
+{"contact_date": "2026-11-04", "queue": "Tutor Support", "inbound": 1, "answered": 1, "answered_within_sl": 0, "abandoned_short": 0, "service_level": 0.0, "avg_handle_time_s": 948.0}
+{"contact_date": "2026-11-05", "queue": "Bookings", "inbound": 0, "answered": 0, "answered_within_sl": 0, "abandoned_short": 0, "service_level": null, "avg_handle_time_s": 833.0}
+{"contact_date": "2026-11-05", "queue": "Escalations", "inbound": 1, "answered": 1, "answered_within_sl": 0, "abandoned_short": 0, "service_level": 0.0, "avg_handle_time_s": 532.0}
+{"contact_date": "2026-11-05", "queue": "Tutor Support", "inbound": 1, "answered": 1, "answered_within_sl": 1, "abandoned_short": 0, "service_level": 1.0, "avg_handle_time_s": 801.0}
+{"contact_date": "2026-11-06", "queue": "Bookings", "inbound": 1, "answered": 1, "answered_within_sl": 1, "abandoned_short": 0, "service_level": 1.0, "avg_handle_time_s": 827.0}
+{"contact_date": "2026-11-07", "queue": "Bookings", "inbound": 1, "answered": 1, "answered_within_sl": 1, "abandoned_short": 0, "service_level": 1.0, "avg_handle_time_s": 137.0}
+{"contact_date": "2026-11-07", "queue": "Parent Support", "inbound": 1, "answered": 1, "answered_within_sl": 0, "abandoned_short": 0, "service_level": 0.0, "avg_handle_time_s": 494.0}
+{"contact_date": "2026-11-08", "queue": "Bookings", "inbound": 0, "answered": 0, "answered_within_sl": 0, "abandoned_short": 0, "service_level": null, "avg_handle_time_s": 555.0}
+{"contact_date": "2026-11-08", "queue": "Tutor Support", "inbound": 1, "answered": 1, "answered_within_sl": 1, "abandoned_short": 0, "service_level": 1.0, "avg_handle_time_s": 117.0}
+{"contact_date": "2026-11-09", "queue": "Bookings", "inbound": 1, "answered": 1, "answered_within_sl": 1, "abandoned_short": 0, "service_level": 1.0, "avg_handle_time_s": 237.0}
+{"contact_date": "2026-11-10", "queue": "Parent Support", "inbound": 1, "answered": 0, "answered_within_sl": 0, "abandoned_short": 0, "service_level": 0.0, "avg_handle_time_s": null}
+{"contact_date": "2026-11-10", "queue": "Tutor Support", "inbound": 2, "answered": 1, "answered_within_sl": 0, "abandoned_short": 1, "service_level": 1.0, "avg_handle_time_s": 594.0}
+{"contact_date": "2026-11-11", "queue": "Bookings", "inbound": 1, "answered": 1, "answered_within_sl": 1, "abandoned_short": 0, "service_level": 1.0, "avg_handle_time_s": 522.0}
+{"contact_date": "2026-11-11", "queue": "Parent Support", "inbound": 0, "answered": 0, "answered_within_sl": 0, "abandoned_short": 0, "service_level": null, "avg_handle_time_s": 892.0}
+{"contact_date": "2026-11-12", "queue": "Bookings", "inbound": 1, "answered": 1, "answered_within_sl": 1, "abandoned_short": 0, "service_level": 1.0, "avg_handle_time_s": 921.0}
+{"contact_date": "2026-11-12", "queue": "Escalations", "inbound": 1, "answered": 1, "answered_within_sl": 0, "abandoned_short": 0, "service_level": 0.0, "avg_handle_time_s": 356.0}
+{"contact_date": "2026-11-13", "queue": "Bookings", "inbound": 2, "answered": 2, "answered_within_sl": 2, "abandoned_short": 0, "service_level": 1.0, "avg_handle_time_s": 560.0}
+{"contact_date": "2026-11-13", "queue": "Escalations", "inbound": 1, "answered": 1, "answered_within_sl": 1, "abandoned_short": 0, "service_level": 1.0, "avg_handle_time_s": 878.0}
+{"contact_date": "2026-11-13", "queue": "Tutor Support", "inbound": 1, "answered": 0, "answered_within_sl": 0, "abandoned_short": 1, "service_level": null, "avg_handle_time_s": null}
+{"contact_date": "2026-11-14", "queue": "Bookings", "inbound": 4, "answered": 3, "answered_within_sl": 2, "abandoned_short": 0, "service_level": 0.5, "avg_handle_time_s": 402.0}
+{"contact_date": "2026-11-14", "queue": "Parent Support", "inbound": 1, "answered": 1, "answered_within_sl": 1, "abandoned_short": 0, "service_level": 1.0, "avg_handle_time_s": 278.0}
+{"contact_date": "2026-11-14", "queue": "Tutor Support", "inbound": 1, "answered": 0, "answered_within_sl": 0, "abandoned_short": 0, "service_level": 0.0, "avg_handle_time_s": 409.0}

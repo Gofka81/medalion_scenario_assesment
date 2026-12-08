@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import os
 import sys
+import time
 from pathlib import Path
 
 import pytest
@@ -13,6 +14,9 @@ import pytest
 # not whatever `python3` is first on PATH.
 os.environ.setdefault("PYSPARK_PYTHON", sys.executable)
 os.environ.setdefault("PYSPARK_DRIVER_PYTHON", sys.executable)
+# PySpark turns timestamps into local-time datetimes: pin the test process to UTC.
+os.environ["TZ"] = "UTC"
+time.tzset()
 
 EXPECTED = Path(__file__).resolve().parent / "expected"
 

@@ -138,12 +138,14 @@ def _sha256(path: Path) -> str:
 
 # --- Run ------------------------------------------------------------------
 def _write_file_rows(spark: SparkSession, df: DataFrame, path: str, file_name: str) -> None:
-    writer = df.write.format("delta")
-    if _table_exists(spark, path):
-        escaped = file_name.replace("'", "''")
-        writer.mode("overwrite").option("replaceWhere", f"_source_file = '{escaped}'").save(path)
-    else:
-        writer.mode("overwrite").save(path)
+    from delta.tables import DeltaTable
+
+    # Change Data Feed lets Silver read only new rows, including rows re-written by replaceWhere.
+    DeltaTable.createIfNotExists(spark).location(path).addColumns(df.schema).property(
+        "delta.enableChangeDataFeed", "true"
+    ).execute()
+    escaped = file_name.replace("'", "''")
+    df.write.format("delta").mode("overwrite").option("replaceWhere", f"_source_file = '{escaped}'").save(path)
 
 
 def run_bronze(spark: SparkSession, cfg: Config) -> dict[str, str]:

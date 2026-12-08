@@ -1,0 +1,79 @@
+{"session_date": "2026-10-03", "programme": "Maths", "booked": 1, "attended": 1, "no_show": 0, "pending": 0, "cancelled": 0, "no_show_rate": 0.0}
+{"session_date": "2026-10-04", "programme": "English", "booked": 1, "attended": 1, "no_show": 0, "pending": 0, "cancelled": 0, "no_show_rate": 0.0}
+{"session_date": "2026-10-04", "programme": "Exam Prep", "booked": 1, "attended": 1, "no_show": 0, "pending": 0, "cancelled": 0, "no_show_rate": 0.0}
+{"session_date": "2026-10-05", "programme": "English", "booked": 1, "attended": 1, "no_show": 0, "pending": 0, "cancelled": 0, "no_show_rate": 0.0}
+{"session_date": "2026-10-06", "programme": "Exam Prep", "booked": 1, "attended": 0, "no_show": 1, "pending": 0, "cancelled": 0, "no_show_rate": 1.0}
+{"session_date": "2026-10-07", "programme": "English", "booked": 1, "attended": 1, "no_show": 0, "pending": 0, "cancelled": 0, "no_show_rate": 0.0}
+{"session_date": "2026-10-07", "programme": "Exam Prep", "booked": 2, "attended": 1, "no_show": 1, "pending": 0, "cancelled": 0, "no_show_rate": 0.5}
+{"session_date": "2026-10-08", "programme": "English", "booked": 1, "attended": 1, "no_show": 0, "pending": 0, "cancelled": 0, "no_show_rate": 0.0}
+{"session_date": "2026-10-09", "programme": "Exam Prep", "booked": 3, "attended": 2, "no_show": 1, "pending": 0, "cancelled": 0, "no_show_rate": 0.3333333333333333}
+{"session_date": "2026-10-10", "programme": "English", "booked": 0, "attended": 0, "no_show": 0, "pending": 0, "cancelled": 1, "no_show_rate": null}
+{"session_date": "2026-10-10", "programme": "Exam Prep", "booked": 3, "attended": 3, "no_show": 0, "pending": 0, "cancelled": 0, "no_show_rate": 0.0}
+{"session_date": "2026-10-11", "programme": "English", "booked": 1, "attended": 0, "no_show": 1, "pending": 0, "cancelled": 1, "no_show_rate": 1.0}
+{"session_date": "2026-10-11", "programme": "Maths", "booked": 1, "attended": 1, "no_show": 0, "pending": 0, "cancelled": 0, "no_show_rate": 0.0}
+{"session_date": "2026-10-12", "programme": "English", "booked": 1, "attended": 1, "no_show": 0, "pending": 0, "cancelled": 0, "no_show_rate": 0.0}
+{"session_date": "2026-10-12", "programme": "Maths", "booked": 2, "attended": 2, "no_show": 0, "pending": 0, "cancelled": 0, "no_show_rate": 0.0}
+{"session_date": "2026-10-13", "programme": "English", "booked": 1, "attended": 1, "no_show": 0, "pending": 0, "cancelled": 0, "no_show_rate": 0.0}
+{"session_date": "2026-10-13", "programme": "Exam Prep", "booked": 1, "attended": 0, "no_show": 1, "pending": 0, "cancelled": 0, "no_show_rate": 1.0}
+{"session_date": "2026-10-13", "programme": "Maths", "booked": 1, "attended": 1, "no_show": 0, "pending": 0, "cancelled": 0, "no_show_rate": 0.0}
+{"session_date": "2026-10-14", "programme": "English", "booked": 1, "attended": 0, "no_show": 0, "pending": 1, "cancelled": 0, "no_show_rate": null}
+{"session_date": "2026-10-14", "programme": "Maths", "booked": 1, "attended": 0, "no_show": 0, "pending": 1, "cancelled": 1, "no_show_rate": null}
+{"session_date": "2026-10-15", "programme": "Exam Prep", "booked": 2, "attended": 2, "no_show": 0, "pending": 0, "cancelled": 0, "no_show_rate": 0.0}
+{"session_date": "2026-10-15", "programme": "Maths", "booked": 1, "attended": 0, "no_show": 1, "pending": 0, "cancelled": 0, "no_show_rate": 1.0}
+{"session_date": "2026-10-16", "programme": "English", "booked": 1, "attended": 1, "no_show": 0, "pending": 0, "cancelled": 0, "no_show_rate": 0.0}
+{"session_date": "2026-10-16", "programme": "Exam Prep", "booked": 1, "attended": 1, "no_show": 0, "pending": 0, "cancelled": 0, "no_show_rate": 0.0}
+{"session_date": "2026-10-16", "programme": "Maths", "booked": 1, "attended": 1, "no_show": 0, "pending": 0, "cancelled": 0, "no_show_rate": 0.0}
+{"session_date": "2026-10-17", "programme": "English", "booked": 2, "attended": 2, "no_show": 0, "pending": 0, "cancelled": 0, "no_show_rate": 0.0}
+{"session_date": "2026-10-17", "programme": "Maths", "booked": 1, "attended": 1, "no_show": 0, "pending": 0, "cancelled": 0, "no_show_rate": 0.0}
+{"session_date": "2026-10-18", "programme": "English", "booked": 0, "attended": 0, "no_show": 0, "pending": 0, "cancelled": 1, "no_show_rate": null}
+{"session_date": "2026-10-18", "programme": "Maths", "booked": 2, "attended": 2, "no_show": 0, "pending": 0, "cancelled": 1, "no_show_rate": 0.0}
+{"session_date": "2026-10-20", "programme": "English", "booked": 1, "attended": 1, "no_show": 0, "pending": 0, "cancelled": 0, "no_show_rate": 0.0}
+{"session_date": "2026-10-20", "programme": "Maths", "booked": 5, "attended": 4, "no_show": 0, "pending": 1, "cancelled": 0, "no_show_rate": 0.0}
+{"session_date": "2026-10-21", "programme": "English", "booked": 1, "attended": 1, "no_show": 0, "pending": 0, "cancelled": 0, "no_show_rate": 0.0}
+{"session_date": "2026-10-21", "programme": "Exam Prep", "booked": 1, "attended": 0, "no_show": 1, "pending": 0, "cancelled": 0, "no_show_rate": 1.0}
+{"session_date": "2026-10-21", "programme": "Maths", "booked": 3, "attended": 1, "no_show": 1, "pending": 1, "cancelled": 0, "no_show_rate": 0.5}
+{"session_date": "2026-10-22", "programme": "Exam Prep", "booked": 1, "attended": 0, "no_show": 1, "pending": 0, "cancelled": 0, "no_show_rate": 1.0}
+{"session_date": "2026-10-22", "programme": "Maths", "booked": 1, "attended": 1, "no_show": 0, "pending": 0, "cancelled": 0, "no_show_rate": 0.0}
+{"session_date": "2026-10-23", "programme": "Exam Prep", "booked": 1, "attended": 1, "no_show": 0, "pending": 0, "cancelled": 0, "no_show_rate": 0.0}
+{"session_date": "2026-10-23", "programme": "Maths", "booked": 2, "attended": 1, "no_show": 1, "pending": 0, "cancelled": 0, "no_show_rate": 0.5}
+{"session_date": "2026-10-24", "programme": "Exam Prep", "booked": 2, "attended": 2, "no_show": 0, "pending": 0, "cancelled": 0, "no_show_rate": 0.0}
+{"session_date": "2026-10-24", "programme": "Maths", "booked": 1, "attended": 1, "no_show": 0, "pending": 0, "cancelled": 0, "no_show_rate": 0.0}
+{"session_date": "2026-10-25", "programme": "Exam Prep", "booked": 1, "attended": 0, "no_show": 1, "pending": 0, "cancelled": 0, "no_show_rate": 1.0}
+{"session_date": "2026-10-25", "programme": "Maths", "booked": 1, "attended": 1, "no_show": 0, "pending": 0, "cancelled": 0, "no_show_rate": 0.0}
+{"session_date": "2026-10-26", "programme": "Maths", "booked": 1, "attended": 0, "no_show": 1, "pending": 0, "cancelled": 0, "no_show_rate": 1.0}
+{"session_date": "2026-10-27", "programme": "English", "booked": 3, "attended": 2, "no_show": 0, "pending": 1, "cancelled": 0, "no_show_rate": 0.0}
+{"session_date": "2026-10-27", "programme": "Exam Prep", "booked": 3, "attended": 3, "no_show": 0, "pending": 0, "cancelled": 0, "no_show_rate": 0.0}
+{"session_date": "2026-10-27", "programme": "Maths", "booked": 2, "attended": 2, "no_show": 0, "pending": 0, "cancelled": 0, "no_show_rate": 0.0}
+{"session_date": "2026-10-28", "programme": "English", "booked": 1, "attended": 1, "no_show": 0, "pending": 0, "cancelled": 0, "no_show_rate": 0.0}
+{"session_date": "2026-10-28", "programme": "Maths", "booked": 1, "attended": 1, "no_show": 0, "pending": 0, "cancelled": 0, "no_show_rate": 0.0}
+{"session_date": "2026-10-29", "programme": "Maths", "booked": 3, "attended": 1, "no_show": 2, "pending": 0, "cancelled": 0, "no_show_rate": 0.6666666666666666}
+{"session_date": "2026-10-30", "programme": "English", "booked": 1, "attended": 0, "no_show": 1, "pending": 0, "cancelled": 0, "no_show_rate": 1.0}
+{"session_date": "2026-11-01", "programme": "Maths", "booked": 1, "attended": 0, "no_show": 1, "pending": 0, "cancelled": 0, "no_show_rate": 1.0}
+{"session_date": "2026-11-02", "programme": "English", "booked": 1, "attended": 1, "no_show": 0, "pending": 0, "cancelled": 0, "no_show_rate": 0.0}
+{"session_date": "2026-11-02", "programme": "Exam Prep", "booked": 1, "attended": 1, "no_show": 0, "pending": 0, "cancelled": 0, "no_show_rate": 0.0}
+{"session_date": "2026-11-02", "programme": "Maths", "booked": 3, "attended": 2, "no_show": 0, "pending": 1, "cancelled": 0, "no_show_rate": 0.0}
+{"session_date": "2026-11-03", "programme": "Maths", "booked": 1, "attended": 1, "no_show": 0, "pending": 0, "cancelled": 0, "no_show_rate": 0.0}
+{"session_date": "2026-11-04", "programme": "Maths", "booked": 0, "attended": 0, "no_show": 0, "pending": 0, "cancelled": 1, "no_show_rate": null}
+{"session_date": "2026-11-05", "programme": "English", "booked": 1, "attended": 1, "no_show": 0, "pending": 0, "cancelled": 0, "no_show_rate": 0.0}
+{"session_date": "2026-11-05", "programme": "Exam Prep", "booked": 1, "attended": 1, "no_show": 0, "pending": 0, "cancelled": 0, "no_show_rate": 0.0}
+{"session_date": "2026-11-05", "programme": "Maths", "booked": 1, "attended": 1, "no_show": 0, "pending": 0, "cancelled": 1, "no_show_rate": 0.0}
+{"session_date": "2026-11-06", "programme": "Exam Prep", "booked": 1, "attended": 1, "no_show": 0, "pending": 0, "cancelled": 0, "no_show_rate": 0.0}
+{"session_date": "2026-11-06", "programme": "Maths", "booked": 3, "attended": 3, "no_show": 0, "pending": 0, "cancelled": 1, "no_show_rate": 0.0}
+{"session_date": "2026-11-07", "programme": "Maths", "booked": 1, "attended": 1, "no_show": 0, "pending": 0, "cancelled": 1, "no_show_rate": 0.0}
+{"session_date": "2026-11-08", "programme": "Maths", "booked": 1, "attended": 1, "no_show": 0, "pending": 0, "cancelled": 0, "no_show_rate": 0.0}
+{"session_date": "2026-11-09", "programme": "Maths", "booked": 4, "attended": 2, "no_show": 2, "pending": 0, "cancelled": 0, "no_show_rate": 0.5}
+{"session_date": "2026-11-10", "programme": "Maths", "booked": 3, "attended": 3, "no_show": 0, "pending": 0, "cancelled": 0, "no_show_rate": 0.0}
+{"session_date": "2026-11-11", "programme": "Maths", "booked": 1, "attended": 1, "no_show": 0, "pending": 0, "cancelled": 0, "no_show_rate": 0.0}
+{"session_date": "2026-11-12", "programme": "Exam Prep", "booked": 1, "attended": 1, "no_show": 0, "pending": 0, "cancelled": 0, "no_show_rate": 0.0}
+{"session_date": "2026-11-12", "programme": "Maths", "booked": 1, "attended": 1, "no_show": 0, "pending": 0, "cancelled": 1, "no_show_rate": 0.0}
+{"session_date": "2026-11-13", "programme": "Maths", "booked": 1, "attended": 1, "no_show": 0, "pending": 0, "cancelled": 0, "no_show_rate": 0.0}
+{"session_date": "2026-11-14", "programme": "Exam Prep", "booked": 0, "attended": 0, "no_show": 0, "pending": 0, "cancelled": 1, "no_show_rate": null}
+{"session_date": "2026-11-14", "programme": "Maths", "booked": 1, "attended": 1, "no_show": 0, "pending": 0, "cancelled": 0, "no_show_rate": 0.0}
+{"session_date": "2026-11-15", "programme": "English", "booked": 1, "attended": 0, "no_show": 0, "pending": 1, "cancelled": 0, "no_show_rate": null}
+{"session_date": "2026-11-15", "programme": "Maths", "booked": 1, "attended": 0, "no_show": 0, "pending": 1, "cancelled": 0, "no_show_rate": null}
+{"session_date": "2026-11-16", "programme": "English", "booked": 1, "attended": 0, "no_show": 0, "pending": 1, "cancelled": 0, "no_show_rate": null}
+{"session_date": "2026-11-17", "programme": "Exam Prep", "booked": 1, "attended": 0, "no_show": 0, "pending": 1, "cancelled": 0, "no_show_rate": null}
+{"session_date": "2026-11-17", "programme": "Maths", "booked": 2, "attended": 0, "no_show": 0, "pending": 2, "cancelled": 0, "no_show_rate": null}
+{"session_date": "2026-11-19", "programme": "Exam Prep", "booked": 1, "attended": 0, "no_show": 0, "pending": 1, "cancelled": 0, "no_show_rate": null}
+{"session_date": "2026-11-20", "programme": "English", "booked": 1, "attended": 0, "no_show": 0, "pending": 1, "cancelled": 0, "no_show_rate": null}
+{"session_date": "2026-11-22", "programme": "Maths", "booked": 1, "attended": 0, "no_show": 0, "pending": 1, "cancelled": 0, "no_show_rate": null}

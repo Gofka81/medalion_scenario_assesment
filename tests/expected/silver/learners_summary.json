@@ -1,0 +1,14 @@
+{
+  "bronze_rows": 69,
+  "duplicates": 3,
+  "records": 66,
+  "quarantined": 0,
+  "warnings": {
+    "learner_ref_valid": 2,
+    "updated_at_date_only": 2
+  },
+  "learners": 52,
+  "versions": 66,
+  "current": 52,
+  "learners_with_history": 13
+}

@@ -1,0 +1,2 @@
+{"session_id": "S00124", "lsn": 100644, "dq_failed_rules": ["scheduled_start_not_far_future"]}
+{"session_id": null, "lsn": 100777, "dq_failed_rules": ["session_id_not_null"]}

@@ -226,3 +226,21 @@ def test_b12_tables_registered_by_name(spark, landing_cfg, bronze_expected_summa
         assert spark.table(f"kl_dev_bronze.{t}").count() == bronze_expected_summary[t]["row_count"]
     # idempotent: registering again changes nothing
     assert register_tables(spark, cfg, "bronze", TABLES) == names
+
+
+# B-13 ---------------------------------------------------------------------
+@pytest.mark.parametrize("table", TABLES)
+def test_b13_change_data_feed_enabled(spark, loaded, table):
+    cfg, _ = loaded
+    detail = spark.sql(f"DESCRIBE DETAIL delta.`{cfg.table_path('bronze', table)}`").first()
+    assert detail["properties"].get("delta.enableChangeDataFeed") == "true"
+
+
+# B-14 ---------------------------------------------------------------------
+def test_b14_relative_paths_work(spark, tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    gen.copy_real_landing(tmp_path / "landing")
+    cfg = Config(landing_dir="landing", lakehouse_dir="lakehouse", env="dev")
+    statuses = run_bronze(spark, cfg)
+    assert set(statuses.values()) == {"loaded"}
+    assert cfg.table_path("bronze", "learners").startswith(str(tmp_path.resolve()))

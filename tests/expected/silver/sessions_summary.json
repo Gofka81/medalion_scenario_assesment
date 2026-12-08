@@ -1,0 +1,16 @@
+{
+  "bronze_rows": 256,
+  "duplicates": 5,
+  "events": 251,
+  "quarantined": 2,
+  "warned_events": 4,
+  "applied_events": 249,
+  "sessions": 123,
+  "deleted_sessions": 3,
+  "status_counts": {
+    "Attended": 76,
+    "No-show": 18,
+    "Booked": 15,
+    "Cancelled": 11
+  }
+}

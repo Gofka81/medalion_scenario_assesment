@@ -1,0 +1,44 @@
+{
+  "contacts": {
+    "bronze_rows": 115,
+    "duplicates": 3,
+    "contacts": 112,
+    "quarantined": 0,
+    "flagged": [
+      {
+        "contact_id": "CT000044",
+        "dq_failed_rules": [],
+        "dq_warnings": [
+          "durations_non_negative"
+        ]
+      }
+    ]
+  },
+  "fact_session": 120,
+  "orphan_sessions": [
+    "S00123"
+  ],
+  "tutor_double_booked": [
+    "S00086",
+    "S00113"
+  ],
+  "outcome_missing": [
+    "S00010",
+    "S00051",
+    "S00070",
+    "S00071",
+    "S00072",
+    "S00123"
+  ],
+  "fact_contact": 112,
+  "contact_learner_links": {
+    "none": 34,
+    "one": 73,
+    "shared_phone": 5
+  },
+  "dim_learner": 68,
+  "dates": [
+    "2026-10-02",
+    "2026-11-22"
+  ]
+}
