@@ -1,0 +1,112 @@
+{
+  "learners": {
+    "table": "bronze.learners",
+    "business_columns": [
+      "learner_id",
+      "learner_ref",
+      "first_name",
+      "last_name",
+      "date_of_birth",
+      "postcode",
+      "school_code",
+      "guardian_phone",
+      "updated_at"
+    ],
+    "metadata_columns": [
+      "_source_file",
+      "_file_sha256",
+      "_ingested_at",
+      "_run_id",
+      "_raw"
+    ],
+    "row_count": 69,
+    "files": [
+      {
+        "file": "learners.csv",
+        "sha256": "f5c78b274a5a44a844f38c26f5a80c02f843ca1ca5c4718ce2d19a16d54eb8d6",
+        "rows": 69
+      }
+    ]
+  },
+  "sessions_cdc": {
+    "table": "bronze.sessions_cdc",
+    "business_columns": [
+      "op",
+      "session_id",
+      "learner_id",
+      "tutor_id",
+      "programme",
+      "scheduled_start",
+      "status",
+      "event_ts",
+      "lsn"
+    ],
+    "metadata_columns": [
+      "_source_file",
+      "_file_sha256",
+      "_ingested_at",
+      "_run_id",
+      "_raw"
+    ],
+    "row_count": 256,
+    "files": [
+      {
+        "file": "sessions_cdc.jsonl",
+        "sha256": "7a0270fe432553263a7cf0c7d561a76eb7f8c240b47b1cf60aecde81e09deeae",
+        "rows": 256
+      }
+    ]
+  },
+  "contacts": {
+    "table": "bronze.contacts",
+    "business_columns": [
+      "contact_id",
+      "interaction_id",
+      "contact_type",
+      "queue",
+      "phone_number",
+      "started_at",
+      "wait_time_s",
+      "answered",
+      "abandoned",
+      "talk_time_s",
+      "hold_time_s",
+      "acw_time_s",
+      "within_sl_threshold",
+      "disposition_code",
+      "_page",
+      "_page_size",
+      "_next_page_token"
+    ],
+    "metadata_columns": [
+      "_source_file",
+      "_file_sha256",
+      "_ingested_at",
+      "_run_id",
+      "_raw"
+    ],
+    "row_count": 115,
+    "files": [
+      {
+        "file": "contacts_page_1.json",
+        "sha256": "2fac9c7695d3fe951bbd1e48f91d58bc328a134300e6e6ceadac383834ec61d3",
+        "rows": 28
+      },
+      {
+        "file": "contacts_page_2.json",
+        "sha256": "15a52a3b670d41b61e2ae858be1b4d631550329ec9086d3c72ee452839ebb918",
+        "rows": 28
+      },
+      {
+        "file": "contacts_page_3.json",
+        "sha256": "69da40935429695e10b14a95fcb00b5043f2fafbd2417350e941ab26d408342f",
+        "rows": 31
+      },
+      {
+        "file": "contacts_page_4.json",
+        "sha256": "d9ef93a4b6ebe0e8e5eba726702103f983a30c2e692f015cc7647d7239781a2e",
+        "rows": 28
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+[project]
+name = "kestrel"
+version = "0.1.0"
+description = "Kestrel Learning medallion pipeline (take-home assessment)"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+    "pyspark==3.5.3",
+    "delta-spark==3.3.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "tests"]
+testpaths = ["tests"]
+addopts = "-ra"
